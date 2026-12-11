@@ -1,0 +1,11 @@
+nilai = [78, 85, 92, 67, 88]
+print(f"Awal : {nilai}")
+nilai.append(95)
+print(f"append(95) : {nilai}")
+nilai.remove(67)
+print(f"remove(67) : {nilai}")
+nilai.sort()
+print(f"sort()     : {nilai}")
+nilai.reverse()
+print(f"reverse()  : {nilai}")
+print(f"max/min/sum/mean: {max(nilai)} / {min(nilai)} / {sum(nilai)} / {sum(nilai)/len(nilai):.2f}")
